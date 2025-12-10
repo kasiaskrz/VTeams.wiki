@@ -1,9 +1,10 @@
- VTeams is a web application that allows users to browse, create, modify, and manage Valorant (first-person shooter game) eSports teams and their players. It provides a simple dashboard where users can add teams, edit their details, assign players or delete teams/players from the app.
+ VTeams is a web application that allows users to browse, create, modify, and manage Valorant (first-person shooter game) eSports teams and their players. It provides a simple dashboard where users can add teams, edit their details, assign players, or delete teams/players from the app.
 
 
 ### 1. Landing Page.
 
 When you open the app, the Landing Page welcomes you with a short description of what the application does.
+
 From here, you can use the navigation bar to discover the rest of the app.
 
 
@@ -12,13 +13,18 @@ From here, you can use the navigation bar to discover the rest of the app.
 ### 2. View Teams.
 
 Go to "Teams" in the navigation bar.
+
 Here you can see:
 * All existing teams
 * Each Team's logo
 * Region
 * Championships
 * List of Players
-You can use the action buttons under each team card to add players, edit the team, or delete it.
+
+You can use the action buttons under each team card to:
+* Add Player
+* Edit Team
+* Delete Team
 
 ### 3. Add New Team.
 Go to "Add Team".
@@ -36,12 +42,13 @@ You can update:
 * Team Name
 * Region
 * Championships
+
 Click on "Save Changes" to apply changes.
 
 ### 5. Deleting a Team.
 Click "Delete" button on any team card.
 
-A confirmation window will appear.
+A confirmation popup will appear.
 Once you confirm, the team is permanently removed from the app.
 
 ## PLAYERS
@@ -73,6 +80,7 @@ Click Edit Player on the player details page.
 You can update:
 * Age
 * Signature agents
+
 Click on "Save Changes" to apply changes.
 
 ### 4. Delete Player.
