@@ -1,5 +1,9 @@
  VTeams is a web application that allows users to browse, create, modify, and manage Valorant (first-person shooter game) eSports teams and their players. It provides a simple dashboard where users can add teams, edit their details, assign players, or delete teams/players from the app.
 
+Navigation bar appears at the top of every page. You can use it to move between:
+* Home
+* Teams
+* Add Team
 
 ### 1. Landing Page.
 
