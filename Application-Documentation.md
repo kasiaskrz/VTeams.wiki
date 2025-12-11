@@ -1,7 +1,7 @@
 # Project Overview
 ## VTeams
 
-is a full-stack MERN (MongoDB, Express, React, Node.js) application designed to manage esports teams and their associated players. The system enables users to create, view, update, and delete team profiles, as well as manage individual players within each team. The project was developed to demonstrate an understanding of end-to-end web application development, covering frontend component architecture, backend API design, and structured data modelling in MongoDB.
+VTeams is a full-stack MERN (MongoDB, Express, React, Node.js) application designed to manage esports teams and their associated players. The system enables users to create, view, update, and delete team profiles, as well as manage individual players within each team. The project was developed to demonstrate an understanding of end-to-end web application development, covering frontend component architecture, backend API design, and structured data modelling in MongoDB.
 The application offers a structured and intuitive interface that allows users to browse teams, view detailed team and player information, and modify data through form components. Axios is used to handle communication between the React frontend and the Express backend, ensuring data retrieval and updates throughout the system.
 
 
@@ -57,19 +57,19 @@ The database ensures that all information remains saved even after the app is cl
 
 ### **Frontend**
 
-* frontend/src/components/ — All React components
-* frontend/src/App.jsx — App routes
-* frontend/src/main.jsx — React entry point
-* frontend/src/axiosConfig.js — Axios instance
-* frontend/index.html — Root HTML
+* src/components/ — All React components
+* src/App.jsx — App routes
+* src/main.jsx — React entry point
+* src/axiosConfig.js — Axios instance
+* index.html — Root HTML
 * vite.config.js — Vite config
 
 
 ##  Key Features
 
 VTeams includes several features:
-Nested CRUD operations: Each team can have multiple players, and both teams and players can be created, edited, and deleted. Players are stored inside their team as subdocuments in MongoDB.
 
+* Each team can have multiple players, and both teams and players can be created, edited, and deleted. Players are stored inside their team as subdocuments in MongoDB.
 * When users type championships or signature agents as comma-separated text, the app converts it into arrays for storage, and back into text when editing.
 * All API requests use a single axios configuration so the frontend stays clean and consistent.
 * React Router handles navigation between pages using IDs, allowing users to open specific teams and players directly.
@@ -128,6 +128,101 @@ All backend routes follow REST conventions:
 
 The frontend sends an Axios request → Express receives it → Mongoose reads or updates MongoDB → a JSON response is returned.
 
+## Frontend Documentation
+
+The frontend is built using React, and it handles everything the user sees and interacts with. It communicates with the backend using Axios and updates the interface based on the data it receives.
+
+### **Main Files**
+
+_App.jsx_
+
+* Sets up all the routes using React Router.
+* Defines the main navigation structure of the app.
+* Connects URLs to components like TeamList, AddTeam, EditPlayer, ...
+
+_main.jsx_
+
+* Entry point for the React app.
+* Renders <App /> into the root HTML element.
+
+_axiosConfig.js_
+* A single Axios instance used for all API calls.
+* Helps keep requests clean and consistent.
+
+### **Components**
+
+All UI elements are built as separate components inside the src/components folder.
+Each component has different functionality:
+
+* TeamList.jsx – Displays all teams.
+* TeamDetails.jsx – Shows details of one team and its players.
+* AddTeam.jsx – Form for creating a new team.
+* EditTeam.jsx – Form for updating an existing team.
+* AddPlayer.jsx – Adds a player to a team.
+* EditPlayer.jsx – Edits an existing player.
+* PlayerDetails.jsx – Shows one player’s info.
+* NavigationBar.jsx / Footer.jsx – Shared UI elements.
+
+All forms use controlled components, meaning React manages the input values.
+This makes it easy to update state and send form data to the backend.
+
+### **Dynamic Routing**
+
+The app uses routes with parameters, such as:
+
+* /teams/:id
+* /teams/:teamId/players/:playerId
+
+This allows the frontend to load the correct team or player based on the ID in the URL.
+
+## Installation & Setup
+
+1. Clone the Repository
+
+> git clone <your-repo-url>
+
+> cd <project-folder>
+
+2. Backend Setup
+
+Navigate to the backend folder:
+
+> cd backend
+
+> npm install
+
+
+Create a .env file with:
+
+> MONGODB_URI=mongodb://127.0.0.1:27017/vteams
+> PORT=4000
+
+
+Then start the backend:
+
+> npm start
+
+
+The API will run on:
+
+> http://localhost:4000
+
+3. Frontend Setup
+
+Open a new terminal and navigate to the frontend:
+
+> cd frontend
+
+> npm install
+
+> npm run dev
+
+The frontend will start at:
+
+> http://localhost:5173
+
+
 ## Target Audience
 The application is intended for users with an interest in esports and team-based competitive games. It provides an organised platform for viewing team compositions, exploring player information, and checking signature agent selections. The system may be useful for fans who enjoy analysing roster composition in a team, player characteristics, and esports team structures in the game Valorant.
+
 
