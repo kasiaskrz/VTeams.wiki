@@ -13,9 +13,7 @@ Navigation bar appears at the top of every page. You can use it to move between:
 
 ### 1. View Teams.
 
-Go to "Teams" in the navigation bar.
-
-Here you can see:
+Go to "Teams" in the navigation bar. Here you can see:
 * All existing teams
 * Each Team's logo
 * Region
@@ -28,8 +26,7 @@ You can use the action buttons under each team card to:
 * Delete Team
 
 ### 2. Add New Team.
-Go to "Add Team".
-Fill out the form:
+Click on the "Add Team" link. Fill out the form:
 * Team Name (required)
 * Region
 * Championships
@@ -47,9 +44,9 @@ You can update:
 Click on "Save Changes" to apply changes.
 
 ### 4. Deleting a Team.
-Click "Delete" button on any team card.
+Click the "Delete" button on any team card.
 
-A confirmation popup will appear.
+A confirmation pop-up will appear.
 Once you confirm, the team is permanently removed from the app.
 
 ## PLAYERS
@@ -65,7 +62,7 @@ Note: Each Team can have a maximum of 5 players.
 
 ### 2. View Player Details.
 
-Click the player name under a team.
+Click the player name on the team card.
 
 You will see:
 
@@ -76,7 +73,7 @@ You will see:
 
 ### 3. Edit Player.
 
-Click Edit Player on the player details page.
+Click "Edit Player" on the player details page.
 
 You can update:
 * Age
@@ -86,6 +83,6 @@ Click on "Save Changes" to apply changes.
 
 ### 4. Delete Player.
 
-Click Delete Player and confirm the action in the popup window.
+Click "Delete Player" and confirm the action in the pop-up window.
 
 The player is removed from the team.
