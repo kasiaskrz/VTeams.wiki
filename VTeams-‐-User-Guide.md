@@ -5,7 +5,7 @@ Navigation bar appears at the top of every page. You can use it to move between:
 * Teams
 * Add Team
 
-### 1. Landing Page.
+
 
 When you open the app, the Landing Page welcomes you with a short description of what the application does.
 
@@ -14,7 +14,7 @@ From here, you can use the navigation bar to discover the rest of the app.
 
 ## TEAMS 
 
-### 2. View Teams.
+### 1. View Teams.
 
 Go to "Teams" in the navigation bar.
 
@@ -30,7 +30,7 @@ You can use the action buttons under each team card to:
 * Edit Team
 * Delete Team
 
-### 3. Add New Team.
+### 2. Add New Team.
 Go to "Add Team".
 Fill out the form:
 * Team Name (required)
@@ -40,7 +40,7 @@ Fill out the form:
 
 Click "Create Team" to save the team in the app.
 
-### 4. Edit Team.
+### 3. Edit Team.
 On any team card, click "Edit".
 You can update:
 * Team Name
@@ -49,7 +49,7 @@ You can update:
 
 Click on "Save Changes" to apply changes.
 
-### 5. Deleting a Team.
+### 4. Deleting a Team.
 Click "Delete" button on any team card.
 
 A confirmation popup will appear.
