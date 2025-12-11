@@ -1,8 +1,10 @@
 # Project Overview
-VTeams is a full-stack MERN (MongoDB, Express, React, Node.js) application designed to manage esports teams and their associated players. The system enables users to create, view, update, and delete team profiles, as well as manage individual players within each team. The project was developed to demonstrate an understanding of end-to-end web application development, covering frontend component architecture, backend API design, and structured data modelling in MongoDB.
+## VTeams
+
+is a full-stack MERN (MongoDB, Express, React, Node.js) application designed to manage esports teams and their associated players. The system enables users to create, view, update, and delete team profiles, as well as manage individual players within each team. The project was developed to demonstrate an understanding of end-to-end web application development, covering frontend component architecture, backend API design, and structured data modelling in MongoDB.
 The application offers a structured and intuitive interface that allows users to browse teams, view detailed team and player information, and modify data through form components. Axios is used to handle communication between the React frontend and the Express backend, ensuring data retrieval and updates throughout the system.
 
-Purpose and Objectives
+## Purpose and Objectives
 The primary purpose of this project is to showcase practical competency in building an interactive and scalable MERN-based system. The objectives include:
 * Implementing full CRUD functionality for teams and nested player entities.
 
@@ -15,17 +17,18 @@ The primary purpose of this project is to showcase practical competency in build
 ##  Key Features
 
 VTeams includes several features:
-* Nested CRUD Operations: Each team contains a list of player profiles stored as subdocuments in MongoDB.
-* Dynamic Data Transformation: The application converts comma-separated strings into arrays to store structured data, and vice versa when editing.
-* Reusable Axios API Instance: All frontend API calls use a central axios configuration to ensure clean and maintainable request logic.
-* Dynamic Routing: React Router is used to navigate between team lists, player details, and edit pages using URL parameters.
-* Data Hydration for Editing: Forms pre-load existing values by fetching data inside useEffect, demonstrating asynchronous data handling.
-* RESTful API Architecture: Routes follow consistent REST conventions for clarity and scalability.
-* Component-Based Structure: The UI is divided into small, reusable components, improving readability and maintainability.
+Nested CRUD operations: Each team can have multiple players, and both teams and players can be created, edited, and deleted. Players are stored inside their team as subdocuments in MongoDB.
+
+* When users type championships or signature agents as comma-separated text, the app converts it into arrays for storage, and back into text when editing.
+* All API requests use a single axios configuration so the frontend stays clean and consistent.
+*  React Router handles navigation between pages using IDs, allowing users to open specific teams and players directly.
+* When editing a team or player, the form automatically loads the existing data using useEffect, making updates simple and intuitive.
+* The API follows REST conventions, with clear routes for creating, reading, updating, and deleting data.
+* The UI is broken into small components, making the code easy to understand, reuse, and maintain.
 
 ## Technology Stack
 
-1. Frontend:
+_**Frontend**_
 * React
 * React Router
 * Axios
@@ -33,7 +36,7 @@ VTeams includes several features:
 * CSS
 * Font Awesome icons
 
-2. Backend:
+_**Backend**_
 
 * Node.js
 * Express.js
